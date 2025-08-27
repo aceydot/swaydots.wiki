@@ -1,0 +1,7 @@
+#### [Home](Home)
+#### [Installation](Installation)
+#### [Upgrading](Upgrading)
+#### [Keybindings](Keybindings)
+#### [Configuration](Configuration)
+#### [Previews](Previews)
+#### [Changelogs](Changelogs)
