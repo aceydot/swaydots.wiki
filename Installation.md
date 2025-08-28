@@ -1,3 +1,5 @@
+### Arch Linux
+
 Read this first:
 
 >  [!IMPORTANT]
@@ -19,3 +21,6 @@ To install swaydots, paste this into your terminal:
 ```bash
 sh <(curl -L https://raw.githubusercontent.com/aceydot/swaydots/refs/heads/main/install.sh)
 ```
+
+### Other
+Install script is only available for Arch-based systems at the moment. Sorry :-(
