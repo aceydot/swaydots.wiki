@@ -1,4 +1,4 @@
-👋 Welcome to the swaydots wiki!
+Welcome to the swaydots wiki!
 
 Here you'll find answers to *most* of your questions.
 
